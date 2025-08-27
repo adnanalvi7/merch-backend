@@ -1,0 +1,102 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Organization List",
+        "routes": {
+            "api": ":type/:version/merchantorganization/list",
+            "admin": ":type/merchantorganization/list",
+            "frontend": "merchantorganization/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Organization Create",
+        "routes": {
+            "api": ":type/:version/merchantorganization",
+            "admin": ":type/merchantorganization",
+            "frontend": "merchantorganization"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Organization Delete",
+        "routes": {
+            "api": ":type/:version/merchantorganization/:id",
+            "admin": ":type/merchantorganization/:id",
+            "frontend": "merchantorganization/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Organization Update",
+        "routes": {
+            "api": ":type/:version/merchantorganization",
+            "admin": ":type/merchantorganization",
+            "frontend": "merchantorganization"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Organization View",
+        "routes": {
+            "api": ":type/:version/merchantorganization/:id",
+            "admin": ":type/merchantorganization/:id",
+            "frontend": "merchantorganization/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Organization List GET All",
+        "routes": {
+            "api": ":type/:version/merchantorganization",
+            "admin": ":type/merchantorganization",
+            "frontend": "merchantorganization"
+        },
+        "function": "findAll"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Organization List",
+        "routes": {
+            "api": ":type/:version/merchantorganization/listdata",
+            "admin": ":type/merchantorganization/listdata",
+            "frontend": "merchantorganization/listdata"
+        },
+        "function": "organizationList"
+    }
+]

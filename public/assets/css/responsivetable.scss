@@ -1,0 +1,265 @@
+table {
+    background: white;
+    border-collapse: collapse;
+    margin: 1.25em 0 0;
+    width: 100%;
+  
+    tr, th, td {
+      border: 1px solid #BDC9D4;
+      border-bottom: 1px solid #BDC9D4;
+      font-size: .875rem;
+    }
+  
+    th, td {
+      padding: 10px 12px;
+      text-align: center;
+    }
+  
+    th {
+      background: #EBEFF3;
+      color: #304354;
+      text-transform: capitalize;
+    }
+  
+    tr {
+      td {
+        background: #ffffff;
+        color: #55738E;
+      }
+  
+      &:nth-of-type(2n+2) td, &:nth-of-type(2n+2) {
+        background: #FCFCFC;
+      }
+    }
+  
+    &.bt {
+      tfoot {
+        th, td {
+          font-size: .8125rem;
+          padding: 0;
+        }
+      }
+  
+      tbody td {
+        font-size: .8125rem;
+        padding: 0;
+      }
+  
+      tfoot {
+        th:before, td:before {
+          background: #56a2cf;
+          color: white;
+          margin-right: 10px;
+          padding: 2px 10px;
+        }
+      }
+  
+      tbody td:before {
+        background: #56a2cf;
+        color: white;
+        margin-right: 10px;
+        padding: 2px 10px;
+      }
+  
+      tfoot {
+        th .bt-content, td .bt-content {
+          display: inline-block;
+          padding: 2px 5px;
+        }
+      }
+  
+      tbody td .bt-content {
+        display: inline-block;
+        padding: 2px 5px;
+      }
+  
+      tfoot {
+        th:first-of-type {
+          &:before, .bt-content {
+            padding-top: 10px;
+          }
+        }
+  
+        td:first-of-type {
+          &:before, .bt-content {
+            padding-top: 10px;
+          }
+        }
+      }
+  
+      tbody td:first-of-type {
+        &:before, .bt-content {
+          padding-top: 10px;
+        }
+      }
+  
+      tfoot {
+        th:last-of-type {
+          &:before, .bt-content {
+            padding-bottom: 10px;
+          }
+        }
+  
+        td:last-of-type {
+          &:before, .bt-content {
+            padding-bottom: 10px;
+          }
+        }
+      }
+  
+      tbody td:last-of-type {
+        &:before, .bt-content {
+          padding-bottom: 10px;
+        }
+      }
+    }
+  }
+
+  @media only screen and (min-width:768px) and (max-width:991px){
+    .content{
+      .questionary{
+        .question_list{
+          .que_box{
+            .que_option{
+              .responsive_table{
+                max-width: 100%;
+                overflow: auto;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  @media screen and (max-width: 767px) {
+    table {
+        border: 0;
+      
+        caption {
+          font-size: 1.3em;
+        }
+      
+        thead {
+          border: none;
+          clip: rect(0 0 0 0);
+          height: 1px;
+          margin: -1px;
+          overflow: hidden;
+          padding: 0;
+          position: absolute;
+          width: 1px;
+        }
+      
+        tr {
+          // border-bottom: 3px solid #ddd;
+          display: block;
+          margin-bottom: .625em;
+        }
+      
+        td {
+          border-bottom: 1px solid #ddd;
+          border-top: none;
+          border-left: none;
+          border-right: none;
+          display: block;
+          font-size: .9rem;
+          text-align: right;
+      
+          &::before {
+            /*
+            * aria-label has no advantage, it won't be read inside a table
+            content: attr(aria-label);
+            */
+            content: attr(data-label);
+            float: left;
+            font-weight: bold;
+            text-transform: uppercase;
+          }
+      
+          &:last-child {
+            border-bottom: 0;
+          }
+        }
+      }
+      .content{
+        .questionary{
+          .question_list{
+            .que_box{
+              .que_option{
+                .responsive_table.checktbl{
+                  table{
+                    td{
+                      width: auto;
+                      display: inline-block;
+                      padding: 10px 3px 10px 10px;  
+                      &:before{
+                        display: inline-block;
+                        width: 100%;
+                        text-align: center;
+                        float: none;
+                      }
+                      &:first-child{
+                        font-size: 1rem;
+                        font-weight: 500;
+                        max-width: 100%;
+                        width: 100%;
+                        padding-left: 44px;
+                        &:before{
+                          display: inline-block;
+                          width: auto;
+                          text-align: left;
+                          text-indent: -29px;
+                        }
+                      }
+                    }
+                  }
+                }
+                .responsive_table.minitable{
+                  table{
+                    td{
+                      width: auto;
+                      display: inline-block;
+                      padding: 10px 3px 10px 10px;  
+                      &:before{
+                        display: inline-block;
+                        width: 100%;
+                        text-align: center;
+                        float: none;
+                      }
+                      &:first-child{
+                        font-size: 1rem;
+                        font-weight: 500;
+                        max-width: 100%;
+                        width: 100%;
+                        padding-left: 44px;
+                        &:before{
+                          display: inline-block;
+                          width: auto;
+                          text-align: left;
+                          text-indent: -29px;
+                        }
+                      }
+                      .custom-control{
+                        padding-left: 1.5rem;
+                        margin-left: 7px;
+                        .custom-control-label{
+                          &:before, &:after{
+                            left: -1.5rem;
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+                .custom-control{
+                  label{
+                    font-size: 15px;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+      
+  }

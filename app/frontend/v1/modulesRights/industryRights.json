@@ -1,0 +1,88 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Industry List",
+        "routes": {
+            "api": ":type/:version/Industry/list",
+            "admin": ":type/Industry/list",
+            "frontend": "Industry/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Industry Create",
+        "routes": {
+            "api": ":type/:version/Industry",
+            "admin": ":type/Industry",
+            "frontend": "Industry"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Industry Delete",
+        "routes": {
+            "api": ":type/:version/Industry/:id",
+            "admin": ":type/Industry/:id",
+            "frontend": "Industry/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Industry Update",
+        "routes": {
+            "api": ":type/:version/Industry",
+            "admin": ":type/Industry",
+            "frontend": "Industry"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Industry View",
+        "routes": {
+            "api": ":type/:version/Industry/:id",
+            "admin": ":type/Industry/:id",
+            "frontend": "Industry/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Industry List GET All",
+        "routes": {
+            "api": ":type/:version/Industry",
+            "admin": ":type/Industry",
+            "frontend": "Industry"
+        },
+        "function": "findAll"
+    }
+]

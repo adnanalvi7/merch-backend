@@ -1,0 +1,88 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Deal Stage List",
+        "routes": {
+            "api": ":type/:version/merchantdealstage/list",
+            "admin": ":type/merchantdealstage/list",
+            "frontend": "merchantdealstage/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Deal Stage Create",
+        "routes": {
+            "api": ":type/:version/merchantdealstage",
+            "admin": ":type/merchantdealstage",
+            "frontend": "merchantdealstage"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Deal Stage Delete",
+        "routes": {
+            "api": ":type/:version/merchantdealstage/:id",
+            "admin": ":type/merchantdealstage/:id",
+            "frontend": "merchantdealstage/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Deal Stage Update",
+        "routes": {
+            "api": ":type/:version/merchantdealstage",
+            "admin": ":type/merchantdealstage",
+            "frontend": "merchantdealstage"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Deal Stage View",
+        "routes": {
+            "api": ":type/:version/merchantdealstage/:id",
+            "admin": ":type/merchantdealstage/:id",
+            "frontend": "merchantdealstage/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Deal Stage List GET All",
+        "routes": {
+            "api": ":type/:version/merchantdealstage",
+            "admin": ":type/merchantdealstage",
+            "frontend": "merchantdealstage"
+        },
+        "function": "findAll"
+    }
+]

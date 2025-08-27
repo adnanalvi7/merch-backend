@@ -1,0 +1,88 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Units List",
+        "routes": {
+            "api": ":type/:version/units/list",
+            "admin": ":type/units/list",
+            "frontend": "units/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Units Create",
+        "routes": {
+            "api": ":type/:version/units",
+            "admin": ":type/units",
+            "frontend": "units"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Units Delete",
+        "routes": {
+            "api": ":type/:version/units/:id",
+            "admin": ":type/units/:id",
+            "frontend": "units/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Units Update",
+        "routes": {
+            "api": ":type/:version/units",
+            "admin": ":type/units",
+            "frontend": "units"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Units View",
+        "routes": {
+            "api": ":type/:version/units/:id",
+            "admin": ":type/units/:id",
+            "frontend": "units/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Units List GET All",
+        "routes": {
+            "api": ":type/:version/units",
+            "admin": ":type/units",
+            "frontend": "units"
+        },
+        "function": "findAll"
+    }
+]

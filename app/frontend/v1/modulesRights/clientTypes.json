@@ -1,0 +1,88 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "ClientTypes List",
+        "routes": {
+            "api": ":type/:version/clienttypes/list",
+            "admin": ":type/clienttypes/list",
+            "frontend": "clienttypes/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "ClientTypes Create",
+        "routes": {
+            "api": ":type/:version/clienttypes",
+            "admin": ":type/clienttypes",
+            "frontend": "clienttypes"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "ClientTypes Delete",
+        "routes": {
+            "api": ":type/:version/clienttypes/:id",
+            "admin": ":type/clienttypes/:id",
+            "frontend": "clienttypes/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "ClientTypes Update",
+        "routes": {
+            "api": ":type/:version/clienttypes",
+            "admin": ":type/clienttypes",
+            "frontend": "clienttypes"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "ClientTypes View",
+        "routes": {
+            "api": ":type/:version/clienttypes/:id",
+            "admin": ":type/clienttypes/:id",
+            "frontend": "clienttypes/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "ClientTypes List GET All",
+        "routes": {
+            "api": ":type/:version/clienttypes",
+            "admin": ":type/clienttypes",
+            "frontend": "clienttypes"
+        },
+        "function": "findAll"
+    }
+]

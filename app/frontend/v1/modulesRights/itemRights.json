@@ -1,0 +1,104 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Item List",
+        "routes": {
+            "api": ":type/:version/item/list",
+            "admin": ":type/item/list",
+            "frontend": "item/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Item Create",
+        "routes": {
+            "api": ":type/:version/item",
+            "admin": ":type/item",
+            "frontend": "item"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Item Delete",
+        "routes": {
+            "api": ":type/:version/item/:id",
+            "admin": ":type/item/:id",
+            "frontend": "item/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Item Update",
+        "routes": {
+            "api": ":type/:version/item",
+            "admin": ":type/item",
+            "frontend": "item"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Item View",
+        "routes": {
+            "api": ":type/:version/item/:id",
+            "admin": ":type/item/:id",
+            "frontend": "item/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Item List GET All",
+        "routes": {
+            "api": ":type/:version/item",
+            "admin": ":type/item",
+            "frontend": "item"
+        },
+        "function": "findAll"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Item Image Add ",
+        "routes": {
+            "api": ":type/:version/item/item_image",
+            "admin": ":type/item/item_image",
+            "frontend": "item/item_image"
+        },
+        "function": "uploadItemImage"
+    }
+
+]

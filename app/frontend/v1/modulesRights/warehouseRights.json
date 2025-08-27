@@ -1,0 +1,88 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "WareHouse List",
+        "routes": {
+            "api": ":type/:version/warehouse/list",
+            "admin": ":type/warehouse/list",
+            "frontend": "warehouse/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "WareHouse Create",
+        "routes": {
+            "api": ":type/:version/warehouse",
+            "admin": ":type/warehouse",
+            "frontend": "warehouse"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "WareHouse Delete",
+        "routes": {
+            "api": ":type/:version/warehouse/:id",
+            "admin": ":type/warehouse/:id",
+            "frontend": "warehouse/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "WareHouse Update",
+        "routes": {
+            "api": ":type/:version/warehouse",
+            "admin": ":type/warehouse",
+            "frontend": "warehouse"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "WareHouse View",
+        "routes": {
+            "api": ":type/:version/warehouse/:id",
+            "admin": ":type/warehouse/:id",
+            "frontend": "warehouse/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "WareHouse List GET All",
+        "routes": {
+            "api": ":type/:version/warehouse",
+            "admin": ":type/warehouse",
+            "frontend": "warehouse"
+        },
+        "function": "findAll"
+    }
+]

@@ -1,0 +1,88 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Prices List",
+        "routes": {
+            "api": ":type/:version/prices/list",
+            "admin": ":type/prices/list",
+            "frontend": "prices/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Prices Create",
+        "routes": {
+            "api": ":type/:version/prices",
+            "admin": ":type/prices",
+            "frontend": "prices"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Prices Delete",
+        "routes": {
+            "api": ":type/:version/prices/:id",
+            "admin": ":type/prices/:id",
+            "frontend": "prices/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Prices Update",
+        "routes": {
+            "api": ":type/:version/prices",
+            "admin": ":type/prices",
+            "frontend": "prices"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Prices View",
+        "routes": {
+            "api": ":type/:version/prices/:id",
+            "admin": ":type/prices/:id",
+            "frontend": "prices/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Prices List GET All",
+        "routes": {
+            "api": ":type/:version/prices",
+            "admin": ":type/prices",
+            "frontend": "prices"
+        },
+        "function": "findAll"
+    }
+]

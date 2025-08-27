@@ -1,0 +1,88 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Goal List",
+        "routes": {
+            "api": ":type/:version/goal/list",
+            "admin": ":type/goal/list",
+            "frontend": "goal/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Goal Create",
+        "routes": {
+            "api": ":type/:version/goal",
+            "admin": ":type/goal",
+            "frontend": "goal"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Goal Delete",
+        "routes": {
+            "api": ":type/:version/goal/:id",
+            "admin": ":type/goal/:id",
+            "frontend": "goal/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Goal Update",
+        "routes": {
+            "api": ":type/:version/goal",
+            "admin": ":type/goal",
+            "frontend": "goal"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Goal View",
+        "routes": {
+            "api": ":type/:version/goal/:id",
+            "admin": ":type/goal/:id",
+            "frontend": "goal/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Goal List GET All",
+        "routes": {
+            "api": ":type/:version/goal",
+            "admin": ":type/goal",
+            "frontend": "goal"
+        },
+        "function": "findAll"
+    }
+]

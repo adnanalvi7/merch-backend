@@ -1,0 +1,88 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "TaskType List",
+        "routes": {
+            "api": ":type/:version/tasktype/list",
+            "admin": ":type/tasktype/list",
+            "frontend": "tasktype/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "TaskType Create",
+        "routes": {
+            "api": ":type/:version/tasktype",
+            "admin": ":type/tasktype",
+            "frontend": "tasktype"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "TaskType Delete",
+        "routes": {
+            "api": ":type/:version/tasktype/:id",
+            "admin": ":type/tasktype/:id",
+            "frontend": "tasktype/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "TaskType Update",
+        "routes": {
+            "api": ":type/:version/tasktype",
+            "admin": ":type/tasktype",
+            "frontend": "tasktype"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "TaskType View",
+        "routes": {
+            "api": ":type/:version/tasktype/:id",
+            "admin": ":type/tasktype/:id",
+            "frontend": "tasktype/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "TaskType List GET All",
+        "routes": {
+            "api": ":type/:version/tasktype",
+            "admin": ":type/tasktype",
+            "frontend": "tasktype"
+        },
+        "function": "findAll"
+    }
+]

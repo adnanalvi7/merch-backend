@@ -1,0 +1,88 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Plan List",
+        "routes": {
+            "api": ":type/:version/plan/list",
+            "admin": ":type/plan/list",
+            "frontend": "plan/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Plan Create",
+        "routes": {
+            "api": ":type/:version/plan",
+            "admin": ":type/plan",
+            "frontend": "plan"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Plan Delete",
+        "routes": {
+            "api": ":type/:version/plan/:id",
+            "admin": ":type/plan/:id",
+            "frontend": "plan/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Plan Update",
+        "routes": {
+            "api": ":type/:version/plan",
+            "admin": ":type/plan",
+            "frontend": "plan"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Plan View",
+        "routes": {
+            "api": ":type/:version/plan/:id",
+            "admin": ":type/plan/:id",
+            "frontend": "plan/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Plan List GET All",
+        "routes": {
+            "api": ":type/:version/plan",
+            "admin": ":type/plan",
+            "frontend": "plan"
+        },
+        "function": "findAll"
+    }
+]

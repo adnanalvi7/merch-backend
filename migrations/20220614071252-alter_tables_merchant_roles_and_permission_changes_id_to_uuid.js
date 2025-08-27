@@ -1,0 +1,31 @@
+'use strict';
+
+const { query } = require("express");
+
+module.exports = {
+  async up (queryInterface, Sequelize) {
+    /**
+     * Add altering commands here.
+     *
+     * Example:
+     * await queryInterface.createTable('users', { id: Sequelize.INTEGER });
+     */
+
+    return queryInterface.sequelize.transaction(t => {
+      return Promise.all([
+        queryInterface.changeColumn('merchant_roles_permissions', 'role_id', {
+          type: Sequelize.UUID
+        }, {transaction: t})
+      ])
+    })
+  },
+
+  async down (queryInterface, Sequelize) {
+    /**
+     * Add reverting commands here.
+     *
+     * Example:
+     * await queryInterface.dropTable('users');
+     */
+  }
+};

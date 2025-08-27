@@ -1,0 +1,103 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer Lead List",
+        "routes": {
+            "api": ":type/:version/merchantcustomerlead/list",
+            "admin": ":type/merchantcustomerlead/list",
+            "frontend": "merchantcustomerlead/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer Lead Create",
+        "routes": {
+            "api": ":type/:version/merchantcustomerlead",
+            "admin": ":type/merchantcustomerlead",
+            "frontend": "merchantcustomerlead"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer Lead Delete",
+        "routes": {
+            "api": ":type/:version/merchantcustomerlead/:id",
+            "admin": ":type/merchantcustomerlead/:id",
+            "frontend": "merchantcustomerlead/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer Lead Update",
+        "routes": {
+            "api": ":type/:version/merchantcustomerlead",
+            "admin": ":type/merchantcustomerlead",
+            "frontend": "merchantcustomerlead"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer Lead View",
+        "routes": {
+            "api": ":type/:version/merchantcustomerlead/:id",
+            "admin": ":type/merchantcustomerlead/:id",
+            "frontend": "merchantcustomerlead/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer Lead List GET All",
+        "routes": {
+            "api": ":type/:version/merchantcustomerlead",
+            "admin": ":type/merchantcustomerlead",
+            "frontend": "merchantcustomerlead"
+        },
+        "function": "findAll"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer Lead Stage Update",
+        "routes": {
+            "api": ":type/:version/merchantcustomerlead/stageUpdate",
+            "admin": ":type/merchantcustomerlead/stageUpdate",
+            "frontend": "merchantcustomerlead/stageUpdate"
+        },
+        "function": "leadStageUpdate"
+    }
+]

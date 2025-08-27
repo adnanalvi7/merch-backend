@@ -1,0 +1,88 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "MerchantRole List",
+        "routes": {
+            "api": ":type/:version/merchantrole/list",
+            "admin": ":type/merchantrole/list",
+            "frontend": "merchantrole/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "MerchantRole Create",
+        "routes": {
+            "api": ":type/:version/merchantrole",
+            "admin": ":type/merchantrole",
+            "frontend": "merchantrole"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "MerchantRole Delete",
+        "routes": {
+            "api": ":type/:version/merchantrole/:id",
+            "admin": ":type/merchantrole/:id",
+            "frontend": "merchantrole/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "MerchantRole Update",
+        "routes": {
+            "api": ":type/:version/merchantrole",
+            "admin": ":type/merchantrole",
+            "frontend": "merchantrole"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "MerchantRole View",
+        "routes": {
+            "api": ":type/:version/merchantrole/:id",
+            "admin": ":type/merchantrole/:id",
+            "frontend": "merchantrole/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "MerchantRole List GET All",
+        "routes": {
+            "api": ":type/:version/merchantrole",
+            "admin": ":type/merchantrole",
+            "frontend": "merchantrole"
+        },
+        "function": "findAll"
+    }
+]

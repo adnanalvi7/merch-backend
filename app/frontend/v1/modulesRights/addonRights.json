@@ -1,0 +1,88 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Addon List",
+        "routes": {
+            "api": ":type/:version/addon/list",
+            "admin": ":type/addon/list",
+            "frontend": "addon/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Addon Create",
+        "routes": {
+            "api": ":type/:version/addon",
+            "admin": ":type/addon",
+            "frontend": "addon"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Addon Delete",
+        "routes": {
+            "api": ":type/:version/addon/:id",
+            "admin": ":type/addon/:id",
+            "frontend": "addon/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Addon Update",
+        "routes": {
+            "api": ":type/:version/addon",
+            "admin": ":type/addon",
+            "frontend": "addon"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Addon View",
+        "routes": {
+            "api": ":type/:version/addon/:id",
+            "admin": ":type/addon/:id",
+            "frontend": "addon/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Addon List GET All",
+        "routes": {
+            "api": ":type/:version/addon",
+            "admin": ":type/addon",
+            "frontend": "addon"
+        },
+        "function": "findAll"
+    }
+]

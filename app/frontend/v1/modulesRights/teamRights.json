@@ -1,0 +1,88 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Team List",
+        "routes": {
+            "api": ":type/:version/team/list",
+            "admin": ":type/team/list",
+            "frontend": "team/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Team Create",
+        "routes": {
+            "api": ":type/:version/team",
+            "admin": ":type/team",
+            "frontend": "team"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Team Delete",
+        "routes": {
+            "api": ":type/:version/team/:id",
+            "admin": ":type/team/:id",
+            "frontend": "team/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Team Update",
+        "routes": {
+            "api": ":type/:version/team",
+            "admin": ":type/team",
+            "frontend": "team"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Team View",
+        "routes": {
+            "api": ":type/:version/team/:id",
+            "admin": ":type/team/:id",
+            "frontend": "team/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Team List GET All",
+        "routes": {
+            "api": ":type/:version/team",
+            "admin": ":type/team",
+            "frontend": "team"
+        },
+        "function": "findAll"
+    }
+]

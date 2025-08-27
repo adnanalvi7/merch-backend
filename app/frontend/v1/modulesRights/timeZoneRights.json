@@ -1,0 +1,88 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "TimeZone List",
+        "routes": {
+            "api": ":type/:version/timezone/list",
+            "admin": ":type/timezone/list",
+            "frontend": "timezone/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "TimeZone Create",
+        "routes": {
+            "api": ":type/:version/timezone",
+            "admin": ":type/timezone",
+            "frontend": "timezone"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "TimeZone Delete",
+        "routes": {
+            "api": ":type/:version/timezone/:id",
+            "admin": ":type/timezone/:id",
+            "frontend": "timezone/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "TimeZone Update",
+        "routes": {
+            "api": ":type/:version/timezone",
+            "admin": ":type/timezone",
+            "frontend": "timezone"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "TimeZone View",
+        "routes": {
+            "api": ":type/:version/timezone/:id",
+            "admin": ":type/timezone/:id",
+            "frontend": "timezone/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "TimeZone List GET All",
+        "routes": {
+            "api": ":type/:version/timezone",
+            "admin": ":type/timezone",
+            "frontend": "timezone"
+        },
+        "function": "findAll"
+    }
+]

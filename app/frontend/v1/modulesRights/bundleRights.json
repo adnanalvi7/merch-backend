@@ -1,0 +1,88 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Bundle List",
+        "routes": {
+            "api": ":type/:version/bundle/list",
+            "admin": ":type/bundle/list",
+            "frontend": "bundle/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Bundle Create",
+        "routes": {
+            "api": ":type/:version/bundle",
+            "admin": ":type/bundle",
+            "frontend": "bundle"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Bundle Delete",
+        "routes": {
+            "api": ":type/:version/bundle/:id",
+            "admin": ":type/bundle/:id",
+            "frontend": "bundle/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Bundle Update",
+        "routes": {
+            "api": ":type/:version/bundle",
+            "admin": ":type/bundle",
+            "frontend": "bundle"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Bundle View",
+        "routes": {
+            "api": ":type/:version/bundle/:id",
+            "admin": ":type/bundle/:id",
+            "frontend": "bundle/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Bundle List GET All",
+        "routes": {
+            "api": ":type/:version/bundle",
+            "admin": ":type/bundle",
+            "frontend": "bundle"
+        },
+        "function": "findAll"
+    }
+]

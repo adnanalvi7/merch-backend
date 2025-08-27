@@ -1,0 +1,3 @@
+Item Name,Video Url,Website Url,Item Code,Unit Quantity,Units,Description,Deactivated,Category,Subcategory,Images,Item Discount,GST,Item Comments,Fix Cost Per Unit,Sales Commission,Minimum Price,Price A,Price B,Price C,Price D,Tax Name,Type,Currency,Additional values
+Name,Item Video Url,Item Website Url,1,1,Gram,Office Use Item,FALSE,Furniture,Chairs,Image,10,10,Good Use,50,10,10,100,50,60,70,Sale tax,Service,USD,Yes
+Name 2,Item Video Url,Item Website Url,1,1,Gram,Office Use Item,FALSE,Furniture,Chairs,Image,10,10,Good Use,50,10,10,100,50,60,70,Income Tax,Product,PKR,No

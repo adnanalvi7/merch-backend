@@ -1,0 +1,88 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Language List",
+        "routes": {
+            "api": ":type/:version/language/list",
+            "admin": ":type/language/list",
+            "frontend": "language/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Language Create",
+        "routes": {
+            "api": ":type/:version/language",
+            "admin": ":type/language",
+            "frontend": "language"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Language Delete",
+        "routes": {
+            "api": ":type/:version/language/:id",
+            "admin": ":type/language/:id",
+            "frontend": "language/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Language Update",
+        "routes": {
+            "api": ":type/:version/language",
+            "admin": ":type/language",
+            "frontend": "language"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Language View",
+        "routes": {
+            "api": ":type/:version/language/:id",
+            "admin": ":type/language/:id",
+            "frontend": "language/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Language List GET All",
+        "routes": {
+            "api": ":type/:version/language",
+            "admin": ":type/language",
+            "frontend": "language"
+        },
+        "function": "findAll"
+    }
+]

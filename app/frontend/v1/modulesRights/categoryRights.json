@@ -1,0 +1,88 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Category List",
+        "routes": {
+            "api": ":type/:version/category/list",
+            "admin": ":type/category/list",
+            "frontend": "category/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Category Create",
+        "routes": {
+            "api": ":type/:version/category",
+            "admin": ":type/category",
+            "frontend": "category"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Category Delete",
+        "routes": {
+            "api": ":type/:version/category/:id",
+            "admin": ":type/category/:id",
+            "frontend": "category/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Category Update",
+        "routes": {
+            "api": ":type/:version/category",
+            "admin": ":type/category",
+            "frontend": "category"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Category View",
+        "routes": {
+            "api": ":type/:version/category/:id",
+            "admin": ":type/category/:id",
+            "frontend": "category/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Category List GET All",
+        "routes": {
+            "api": ":type/:version/category",
+            "admin": ":type/category",
+            "frontend": "category"
+        },
+        "function": "findAll"
+    }
+]

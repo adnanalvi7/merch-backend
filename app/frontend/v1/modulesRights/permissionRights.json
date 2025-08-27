@@ -1,0 +1,88 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "MerchantPermission List",
+        "routes": {
+            "api": ":type/:version/merchantpermission/list",
+            "admin": ":type/merchantpermission/list",
+            "frontend": "merchantpermission/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "MerchantPermission Create",
+        "routes": {
+            "api": ":type/:version/merchantpermission",
+            "admin": ":type/merchantpermission",
+            "frontend": "merchantpermission"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "MerchantPermission Delete",
+        "routes": {
+            "api": ":type/:version/merchantpermission/:id",
+            "admin": ":type/merchantpermission/:id",
+            "frontend": "merchantpermission/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "MerchantPermission Update",
+        "routes": {
+            "api": ":type/:version/merchantpermission",
+            "admin": ":type/merchantpermission",
+            "frontend": "merchantpermission"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "MerchantPermission View",
+        "routes": {
+            "api": ":type/:version/merchantpermission/:id",
+            "admin": ":type/merchantpermission/:id",
+            "frontend": "merchantpermission/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "MerchantPermission List GET All",
+        "routes": {
+            "api": ":type/:version/merchantpermission",
+            "admin": ":type/merchantpermission",
+            "frontend": "merchantpermission"
+        },
+        "function": "findAll"
+    }
+]

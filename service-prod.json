@@ -1,0 +1,31 @@
+{
+  "executionRoleArn": "arn:aws:iam::911167928699:role/taskrole",
+  "containerDefinitions": [
+    {
+      "logConfiguration": {
+        "logDriver": "awslogs",
+        "options": {
+          "awslogs-group": "merch-backend-prod",
+          "awslogs-region": "us-west-2",
+          "awslogs-stream-prefix": "ecs"
+        }
+      },
+      "portMappings": [
+        {
+          "hostPort": 80,
+          "protocol": "tcp",
+          "containerPort": 80
+        }
+      ],
+      "cpu": 512,
+      "memory": 1024,
+      "image": "911167928699.dkr.ecr.us-west-2.amazonaws.com/merch-backend:prod",
+      "name": "merch-backend-prod"
+    }
+  ],
+  "memory": "2048",
+  "taskRoleArn": "arn:aws:iam::911167928699:role/taskrole",
+  "family": "merch-backend-prod",
+  "networkMode": "awsvpc",
+  "cpu": "1024"
+}

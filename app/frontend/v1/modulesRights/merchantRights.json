@@ -1,0 +1,714 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Merchant List",
+        "routes": {
+            "api": ":type/:version/merchant/list",
+            "admin": ":type/merchant/list",
+            "frontend": "merchant/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Merchant List",
+        "routes": {
+            "api": ":type/:version/merchantcustomernew/list",
+            "admin": ":type/merchantcustomernew/list",
+            "frontend": "merchantcustomernew/list"
+        },
+        "function": "index1"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Merchant Create",
+        "routes": {
+            "api": ":type/:version/merchant",
+            "admin": ":type/merchant",
+            "frontend": "merchant"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Onboarding",
+        "routes": {
+            "api": ":type/:version/merchant/onboarding",
+            "admin": ":type/merchant/onboarding",
+            "frontend": "merchant/onboarding"
+        },
+        "function": "onboarding"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Merchant Delete",
+        "routes": {
+            "api": ":type/:version/merchant/:id",
+            "admin": ":type/merchant/:id",
+            "frontend": "merchant/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Merchant Update",
+        "routes": {
+            "api": ":type/:version/merchant",
+            "admin": ":type/merchant",
+            "frontend": "merchant"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Merchant View",
+        "routes": {
+            "api": ":type/:version/merchant/:id",
+            "admin": ":type/merchant/:id",
+            "frontend": "merchant/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Merchant List GET All",
+        "routes": {
+            "api": ":type/:version/merchant",
+            "admin": ":type/merchant",
+            "frontend": "merchant"
+        },
+        "function": "findAll"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Merchant Profile Photo",
+        "routes": {
+            "api": ":type/:version/merchant/profile_profile",
+            "admin": ":type/merchant/profile_profile",
+            "frontend": "merchant/profile_profile"
+        },
+        "function": "uploadProfileImage"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Starting Day",
+        "routes": {
+            "api": ":type/:version/merchant/changestartingday",
+            "admin": ":type/merchant/changestartingday",
+            "frontend": "merchant/changestartingday"
+        },
+        "function": "changeStartingDay"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Merchant Cover Photo",
+        "routes": {
+            "api": ":type/:version/merchant/cover_image",
+            "admin": ":type/merchant/cover_image",
+            "frontend": "merchant/cover_image"
+        },
+        "function": "uploadCoverImage"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Roles List",
+        "routes": {
+            "api": ":type/:version/merchant/role/list",
+            "admin": ":type/merchant/role/list",
+            "frontend": "merchant/role/list"
+        },
+        "function": "merchantRoles"
+    },
+    {
+        "method": [
+            "GET",
+			"POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Profile",
+        "routes": {
+            "api": ":type/:version/merchant/merchantprofile",
+            "admin": ":type/merchant/merchantprofile",
+            "frontend": "merchant/merchantprofile"
+        },
+        "function": "merchantProfile"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Update merchant plan",
+        "routes": {
+            "api": ":type/:version/updatemerchantplan",
+            "admin": ":type/updatemerchantplan",
+            "frontend": "updatemerchantplan"
+        },
+        "function": "updateMerchantPlan"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Complete Registration",
+        "routes": {
+            "api": ":type/:version/completeregistration",
+            "admin": ":type/completeregistration",
+            "frontend": "completeregistration"
+        },
+        "function": "completeregistration"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Get Invoice",
+        "routes": {
+            "api": ":type/:version/merchant/getinvoice",
+            "admin": ":type/merchant/getinvoice",
+            "frontend": "merchant/getinvoice"
+        },
+        "function": "getinvoice"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Get Transaction",
+        "routes": {
+            "api": ":type/:version/merchant/gettransactions",
+            "admin": ":type/merchant/gettransactions",
+            "frontend": "merchant/gettransactions"
+        },
+        "function": "gettransactions"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Get Transaction",
+        "routes": {
+            "api": ":type/:version/merchant/addcreditcard",
+            "admin": ":type/merchant/addcreditcard",
+            "frontend": "merchant/addcreditcard"
+        },
+        "function": "addcreditcard"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Set Default Card",
+        "routes": {
+            "api": ":type/:version/merchant/setdefaultcard",
+            "admin": ":type/merchant/setdefaultcard",
+            "frontend": "merchant/setdefaultcard"
+        },
+        "function": "setdefaultcard"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Get Transaction",
+        "routes": {
+            "api": ":type/:version/merchant/getcustomercard",
+            "admin": ":type/merchant/getcustomercard",
+            "frontend": "merchant/getcustomercard"
+        },
+        "function": "getcustomercard"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Send Inviation to user",
+        "routes": {
+            "api": ":type/:version/merchant/sendinvitationtouser",
+            "admin": ":type/merchant/sendinvitationtouser",
+            "frontend": "merchant/sendinvitationtouser"
+        },
+        "function": "sendInvitationToUser"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Delete Merchant User",
+        "routes": {
+            "api": ":type/:version/merchant/deletemerchantuser/:id",
+            "admin": ":type/merchant/deletemerchantuser/:id",
+            "frontend": "merchant/deletemerchantuser/:id"
+        },
+        "function": "deleteMerchantUser"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Delete Merchant Invite User",
+        "routes": {
+            "api": ":type/:version/merchant/deletemerchantinviteuser",
+            "admin": ":type/merchant/deletemerchantinviteuser",
+            "frontend": "merchant/deletemerchantinviteuser"
+        },
+        "function": "deleteMerchantInviteUser"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Delete Customer Credit Card",
+        "routes": {
+            "api": ":type/:version/merchant/deletecustomercards/:id",
+            "admin": ":type/merchant/deletecustomercards/:id",
+            "frontend": "merchant/deletecustomercards/:id"
+        },
+        "function": "deletecustomercards"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Update Address Formate",
+        "routes": {
+            "api": ":type/:version/merchant/updateaddressformate",
+            "admin": ":type/merchant/updateaddressformate",
+            "frontend": "merchant/updateaddressformate"
+        },
+        "function": "updateMerchantAddressFormate"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Add Merchant Currency Conversion",
+        "routes": {
+            "api": ":type/:version/merchant/addmerchantcurrencyconversion",
+            "admin": ":type/merchant/addmerchantcurrencyconversion",
+            "frontend": "merchant/addmerchantcurrencyconversion"
+        },
+        "function": "addMerchantCurrencyConversion"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Remove Merchant Currency",
+        "routes": {
+            "api": ":type/:version/merchant/removemerchantcurrencyconversion/:id",
+            "admin": ":type/merchant/removemerchantcurrencyconversion/:id",
+            "frontend": "merchant/removemerchantcurrencyconversion/:id"
+        },
+        "function": "removeMerchantCurrencyConversion"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Add Merchant Currency",
+        "routes": {
+            "api": ":type/:version/merchant/addmerchantcurrency",
+            "admin": ":type/merchant/addmerchantcurrency",
+            "frontend": "merchant/addmerchantcurrency"
+        },
+        "function": "addMerchantCurrency"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Remove Merchant Currency",
+        "routes": {
+            "api": ":type/:version/merchant/removemerchantcurrency/:id",
+            "admin": ":type/merchant/removemerchantcurrency/:id",
+            "frontend": "merchant/removemerchantcurrency/:id"
+        },
+        "function": "removeMerchantCurrency"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Add Merchant Clauses",
+        "routes": {
+            "api": ":type/:version/merchant/addmerchantclauses",
+            "admin": ":type/merchant/addmerchantclauses",
+            "frontend": "merchant/addmerchantclauses"
+        },
+        "function": "addMerchantClauses"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Add Merchant Currency",
+        "routes": {
+            "api": ":type/:version/merchant/updatemerchantclauses",
+            "admin": ":type/merchant/updatemerchantclauses",
+            "frontend": "merchant/updatemerchantclauses"
+        },
+        "function": "updateMerchantClauses"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Remove Merchant Currency",
+        "routes": {
+            "api": ":type/:version/merchant/removemerchantclauses/:id",
+            "admin": ":type/merchant/removemerchantclauses/:id",
+            "frontend": "merchant/removemerchantclauses/:id"
+        },
+        "function": "removeMerchantClauses"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Document",
+        "routes": {
+            "api": ":type/:version/merchant/merchant_document",
+            "admin": ":type/merchant/merchant_document",
+            "frontend": "merchant/merchant_document"
+        },
+        "function": "uploadMerchantDocument"
+        
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Remove Merchant Document",
+        "routes": {
+            "api": ":type/:version/merchant/removedocument/:id",
+            "admin": ":type/merchant/removedocument/:id",
+            "frontend": "merchant/removedocument/:id"
+        },
+        "function": "removeDocument"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Update",
+        "routes": {
+            "api": ":type/:version/merchant/updatemerchantprofile",
+            "admin": ":type/merchant/updatemerchantprofile",
+            "frontend": "merchant/updatemerchantprofile"
+        },
+        "function": "updateMerchantProfile"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Add Merchant Custom Cost",
+        "routes": {
+            "api": ":type/:version/merchant/addmerchantcustomcost",
+            "admin": ":type/merchant/addmerchantcustomcost",
+            "frontend": "merchant/addmerchantcustomcost"
+        },
+        "function": "addMerchantCustomCost"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant View",
+        "routes": {
+            "api": ":type/:version/merchantinfo/:id",
+            "admin": ":type/merchantinfo/:id",
+            "frontend": "merchantinfo/:id"
+        },
+        "function": "merchantinfo"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Get Merchant Custom Cost Measurements",
+        "routes": {
+            "api": ":type/:version/merchant/getCustomCostMeasurements",
+            "admin": ":type/merchant/getCustomCostMeasurements",
+            "frontend": "merchant/getCustomCostMeasurements"
+        },
+        "function": "getCustomCostMeasurements"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Get Merchant Custom Cost Symbols",
+        "routes": {
+            "api": ":type/:version/merchant/getCustomCostSymbols",
+            "admin": ":type/merchant/getCustomCostSymbols",
+            "frontend": "merchant/getCustomCostSymbols"
+        },
+        "function": "getCustomCostSymbols"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Add Merchant Custom Cost Measurements",
+        "routes": {
+            "api": ":type/:version/merchant/addCustomCostMeasurements",
+            "admin": ":type/merchant/addCustomCostMeasurements",
+            "frontend": "merchant/addCustomCostMeasurements"
+        },
+        "function": "addCustomCostMeasurements"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Add Merchant Custom Cost Symbols",
+        "routes": {
+            "api": ":type/:version/merchant/addCustomCostSymbols",
+            "admin": ":type/merchant/addCustomCostSymbols",
+            "frontend": "merchant/addCustomCostSymbols"
+        },
+        "function": "addCustomCostSymbols"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Remove Merchant Custom Cost Symbols",
+        "routes": {
+            "api": ":type/:version/merchant/removeCustomCostSymbols/:id",
+            "admin": ":type/merchant/removeCustomCostSymbols/:id",
+            "frontend": "merchant/removeCustomCostSymbols/:id"
+        },
+        "function": "removeCustomCostSymbols"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Remove Merchant Custom Cost Measurements",
+        "routes": {
+            "api": ":type/:version/merchant/removeCustomCostMeasurements/:id",
+            "admin": ":type/merchant/removeCustomCostMeasurements/:id",
+            "frontend": "merchant/removeCustomCostMeasurements/:id"
+        },
+        "function": "removeCustomCostMeasurements"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Remove Merchant Custom Cost",
+        "routes": {
+            "api": ":type/:version/merchant/removecustomcost/:id",
+            "admin": ":type/merchant/removecustomcost/:id",
+            "frontend": "merchant/removecustomcost/:id"
+        },
+        "function": "removeMerchantCustomCost"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Merchant Date Time",
+        "routes": {
+            "api": ":type/:version/merchant/getdatetime",
+            "admin": ":type/merchant/getdatetime",
+            "frontend": "merchant/getdatetime"
+        },
+        "function": "getDateTime"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Users",
+        "routes": {
+            "api": ":type/:version/merchant/users/:id",
+            "admin": ":type/merchant/users/:id",
+            "frontend": "merchant/users/:id"
+        },
+        "function": "users"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Find Merchant",
+        "routes": {
+            "api": ":type/:version/findmerchant",
+            "admin": ":type/findmerchant",
+            "frontend": "findmerchant"
+        },
+        "function": "findMerchant"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Active Invited User",
+        "routes": {
+            "api": ":type/:version/activeinviteduser",
+            "admin": ":type/activeinviteduser",
+            "frontend": "activeinviteduser"
+        },
+        "function": "activeInvitedUser"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Resend Email",
+        "routes": {
+            "api": ":type/:version/resendemail",
+            "admin": ":type/resendemail",
+            "frontend": "resendemail"
+        },
+        "function": "reSendEmail"
+    },
+    {
+        "method": [
+            "GET",
+			"POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Merchant Profile",
+        "routes": {
+            "api": ":type/:version/merchant/merchantprofile/details/:id",
+            "admin": ":type/merchant/merchantprofile/details/:id",
+            "frontend": "merchant/merchantprofile/details/:id"
+        },
+        "function": "getMerchantDetails"
+    }
+]

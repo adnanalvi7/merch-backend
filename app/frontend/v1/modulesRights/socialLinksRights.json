@@ -1,0 +1,88 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Social Links List",
+        "routes": {
+            "api": ":type/:version/sociallinks/list",
+            "admin": ":type/sociallinks/list",
+            "frontend": "sociallinks/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Social Links Create",
+        "routes": {
+            "api": ":type/:version/sociallinks",
+            "admin": ":type/sociallinks",
+            "frontend": "sociallinks"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Social Links Delete",
+        "routes": {
+            "api": ":type/:version/sociallinks/:id",
+            "admin": ":type/sociallinks/:id",
+            "frontend": "sociallinks/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Social Links Update",
+        "routes": {
+            "api": ":type/:version/sociallinks",
+            "admin": ":type/sociallinks",
+            "frontend": "sociallinks"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Social Links View",
+        "routes": {
+            "api": ":type/:version/sociallinks/:id",
+            "admin": ":type/sociallinks/:id",
+            "frontend": "sociallinks/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Social Links List GET All",
+        "routes": {
+            "api": ":type/:version/sociallinks",
+            "admin": ":type/sociallinks",
+            "frontend": "sociallinks"
+        },
+        "function": "findAll"
+    }
+]

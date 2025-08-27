@@ -1,0 +1,88 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Cities List",
+        "routes": {
+            "api": ":type/:version/cities/list",
+            "admin": ":type/cities/list",
+            "frontend": "cities/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Cities Create",
+        "routes": {
+            "api": ":type/:version/cities",
+            "admin": ":type/cities",
+            "frontend": "cities"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Cities Delete",
+        "routes": {
+            "api": ":type/:version/cities/:id",
+            "admin": ":type/cities/:id",
+            "frontend": "cities/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Cities Update",
+        "routes": {
+            "api": ":type/:version/cities",
+            "admin": ":type/cities",
+            "frontend": "cities"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Cities View",
+        "routes": {
+            "api": ":type/:version/cities/:id",
+            "admin": ":type/cities/:id",
+            "frontend": "cities/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Cities List GET All",
+        "routes": {
+            "api": ":type/:version/cities",
+            "admin": ":type/cities",
+            "frontend": "cities"
+        },
+        "function": "findAll"
+    }
+]

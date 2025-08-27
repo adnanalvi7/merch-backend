@@ -1,0 +1,51 @@
+image: atlassian/default-image:2
+options:
+  docker: true
+  size: 2x
+pipelines:
+  branches:
+    '{develop,master}':
+      - step:
+          name: Build and AWS Setup
+          services:
+            - docker
+          script:
+            - rm -rf .env
+            - apt-get update -y && apt-get install -y awscli
+            - if [[ $BITBUCKET_BRANCH == develop ]]; then export ENV="dev" ; fi
+            - if [[ $BITBUCKET_BRANCH == master ]]; then export ENV="prod" ; fi
+            - aws s3 cp s3://osmos-app-env/.env-$ENV-merch-backend .env
+            - cat .env
+            - rm -rf config/config.json
+            - aws s3 cp s3://osmos-app-env/config-mailbox-$ENV.json config/config.json
+            - export IMAGE_NAME=merch-backend
+            - docker build -t merch-backend .
+            - docker tag merch-backend merch-backend:$BITBUCKET_COMMIT
+            # use pipe to push the image to AWS ECR
+            - pipe: atlassian/aws-ecr-push-image:1.3.0
+              variables:
+                AWS_ACCESS_KEY_ID: $AWS_ACCESS_KEY_ID
+                AWS_SECRET_ACCESS_KEY: $AWS_SECRET_ACCESS_KEY
+                AWS_DEFAULT_REGION: us-west-2
+                IMAGE_NAME: merch-backend
+                TAGS: $ENV
+      - step:
+          name: Deploy to ECS
+          script:
+            # Replace the docker image name in the task definition with the newly pushed image.
+            - export IMAGE_NAME=merch-backend
+            - if [[ $BITBUCKET_BRANCH == develop ]]; then export ENV="dev" ; fi
+            - if [[ $BITBUCKET_BRANCH == master ]]; then export ENV="prod" ; fi
+            # Update the task definition.
+            - pipe: atlassian/aws-ecs-deploy:1.0.0
+              variables:
+                AWS_ACCESS_KEY_ID: $AWS_ACCESS_KEY_ID
+                AWS_SECRET_ACCESS_KEY: $AWS_SECRET_ACCESS_KEY
+                AWS_DEFAULT_REGION: us-west-2
+                CLUSTER_NAME: '$ENV-cluster'
+                SERVICE_NAME: 'merch-backend-$ENV'
+                TASK_DEFINITION: 'service-$ENV.json'
+definitions:
+  services:
+    docker:
+      memory: 4096

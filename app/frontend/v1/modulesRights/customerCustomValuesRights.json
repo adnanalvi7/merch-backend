@@ -1,0 +1,44 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "CustomValues",
+        "routes": {
+            "api": ":type/:version/customvalues/add",
+            "admin": ":type/customvalues/add",
+            "frontend": "customvalues/add"
+        },
+        "function": "add"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "CustomValues",
+        "routes": {
+            "api": ":type/:version/customvalues/getCustomValues",
+            "admin": ":type/customvalues/getCustomValues",
+            "frontend": "customvalues/getCustomValues"
+        },
+        "function": "getCustomValues"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "CustomValues",
+        "routes": {
+            "api": ":type/:version/customvalues/removeCustomValues/:id",
+            "admin": ":type/customvalues/removeCustomValues/:id",
+            "frontend": "customvalues/removeCustomValues/:id"
+        },
+        "function": "removeCustomValues"
+    }
+]

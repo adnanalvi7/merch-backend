@@ -1,0 +1,131 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer Quote List",
+        "routes": {
+            "api": ":type/:version/merchantcustomerquote/list",
+            "admin": ":type/merchantcustomerquote/list",
+            "frontend": "merchantcustomerquote/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer Quote Create",
+        "routes": {
+            "api": ":type/:version/merchantcustomerquote",
+            "admin": ":type/merchantcustomerquote",
+            "frontend": "merchantcustomerquote"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer Quote Delete",
+        "routes": {
+            "api": ":type/:version/merchantcustomerquote/:id",
+            "admin": ":type/merchantcustomerquote/:id",
+            "frontend": "merchantcustomerquote/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer Quote Update",
+        "routes": {
+            "api": ":type/:version/merchantcustomerquote",
+            "admin": ":type/merchantcustomerquote",
+            "frontend": "merchantcustomerquote"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer Quote View",
+        "routes": {
+            "api": ":type/:version/merchantcustomerquote/:id",
+            "admin": ":type/merchantcustomerquote/:id",
+            "frontend": "merchantcustomerquote/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer Quote List GET All",
+        "routes": {
+            "api": ":type/:version/merchantcustomerquote",
+            "admin": ":type/merchantcustomerquote",
+            "frontend": "merchantcustomerquote"
+        },
+        "function": "findAll"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer Quote Filter Update",
+        "routes": {
+            "api": ":type/:version/merchantcustomerquote/filter",
+            "admin": ":type/merchantcustomerquote/filter",
+            "frontend": "merchantcustomerquote/filter"
+        },
+        "function": "saveFilter"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer Quote FilterList",
+        "routes": {
+            "api": ":type/:version/merchantcustomerquote/filterlist",
+            "admin": ":type/merchantcustomerquote/filterlist",
+            "frontend": "merchantcustomerquote/filterlist"
+        },
+        "function": "filterList"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer Quote FilterList",
+        "routes": {
+            "api": ":type/:version/merchantcustomerquote/filter/:id",
+            "admin": ":type/merchantcustomerquote/filter/:id",
+            "frontend": "merchantcustomerquote/filter/:id"
+        },
+        "function": "deleteFilter"
+    }
+]

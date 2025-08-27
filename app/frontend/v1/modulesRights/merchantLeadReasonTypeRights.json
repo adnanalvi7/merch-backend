@@ -1,0 +1,88 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Lead Reason Type List",
+        "routes": {
+            "api": ":type/:version/merchantleadreasontype/list",
+            "admin": ":type/merchantleadreasontype/list",
+            "frontend": "merchantleadreasontype/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Lead Reason Type Create",
+        "routes": {
+            "api": ":type/:version/merchantleadreasontype",
+            "admin": ":type/merchantleadreasontype",
+            "frontend": "merchantleadreasontype"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Lead Reason Type Delete",
+        "routes": {
+            "api": ":type/:version/merchantleadreasontype/:id",
+            "admin": ":type/merchantleadreasontype/:id",
+            "frontend": "merchantleadreasontype/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Lead Reason Type Update",
+        "routes": {
+            "api": ":type/:version/merchantleadreasontype",
+            "admin": ":type/merchantleadreasontype",
+            "frontend": "merchantleadreasontype"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Lead Reason Type View",
+        "routes": {
+            "api": ":type/:version/merchantleadreasontype/:id",
+            "admin": ":type/merchantleadreasontype/:id",
+            "frontend": "merchantleadreasontype/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Lead Reason Type List GET All",
+        "routes": {
+            "api": ":type/:version/merchantleadreasontype",
+            "admin": ":type/merchantleadreasontype",
+            "frontend": "merchantleadreasontype"
+        },
+        "function": "findAll"
+    }
+]

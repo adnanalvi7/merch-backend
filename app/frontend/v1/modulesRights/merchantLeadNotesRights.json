@@ -1,0 +1,88 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Lead Notes List",
+        "routes": {
+            "api": ":type/:version/merchantleadnote/list",
+            "admin": ":type/merchantleadnote/list",
+            "frontend": "merchantleadnote/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Lead Notes Create",
+        "routes": {
+            "api": ":type/:version/merchantleadnote",
+            "admin": ":type/merchantleadnote",
+            "frontend": "merchantleadnote"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Lead Notes Delete",
+        "routes": {
+            "api": ":type/:version/merchantleadnote/:id",
+            "admin": ":type/merchantleadnote/:id",
+            "frontend": "merchantleadnote/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Lead Notes Update",
+        "routes": {
+            "api": ":type/:version/merchantleadnote",
+            "admin": ":type/merchantleadnote",
+            "frontend": "merchantleadnote"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Lead Notes View",
+        "routes": {
+            "api": ":type/:version/merchantleadnote/:id",
+            "admin": ":type/merchantleadnote/:id",
+            "frontend": "merchantleadnote/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Lead Notes List GET All",
+        "routes": {
+            "api": ":type/:version/merchantleadnote",
+            "admin": ":type/merchantleadnote",
+            "frontend": "merchantleadnote"
+        },
+        "function": "findAll"
+    }
+]

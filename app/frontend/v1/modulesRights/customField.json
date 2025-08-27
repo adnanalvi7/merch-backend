@@ -1,0 +1,88 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "CustomField List",
+        "routes": {
+            "api": ":type/:version/customfield/list",
+            "admin": ":type/customfield/list",
+            "frontend": "customfield/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "CustomField Create",
+        "routes": {
+            "api": ":type/:version/customfield",
+            "admin": ":type/customfield",
+            "frontend": "customfield"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "CustomField Delete",
+        "routes": {
+            "api": ":type/:version/customfield/:id",
+            "admin": ":type/customfield/:id",
+            "frontend": "customfield/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "CustomField Update",
+        "routes": {
+            "api": ":type/:version/customfield",
+            "admin": ":type/customfield",
+            "frontend": "customfield"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "CustomField View",
+        "routes": {
+            "api": ":type/:version/customfield/:id",
+            "admin": ":type/customfield/:id",
+            "frontend": "customfield/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "CustomField List GET All",
+        "routes": {
+            "api": ":type/:version/customfield",
+            "admin": ":type/customfield",
+            "frontend": "customfield"
+        },
+        "function": "findAll"
+    }
+]

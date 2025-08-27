@@ -1,0 +1,88 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "GoalType List",
+        "routes": {
+            "api": ":type/:version/goaltype/list",
+            "admin": ":type/goaltype/list",
+            "frontend": "goaltype/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "GoalType Create",
+        "routes": {
+            "api": ":type/:version/goaltype",
+            "admin": ":type/goaltype",
+            "frontend": "goaltype"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "GoalType Delete",
+        "routes": {
+            "api": ":type/:version/goaltype/:id",
+            "admin": ":type/goaltype/:id",
+            "frontend": "goaltype/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "GoalType Update",
+        "routes": {
+            "api": ":type/:version/goaltype",
+            "admin": ":type/goaltype",
+            "frontend": "goaltype"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "GoalType View",
+        "routes": {
+            "api": ":type/:version/goaltype/:id",
+            "admin": ":type/goaltype/:id",
+            "frontend": "goaltype/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "GoalType List GET All",
+        "routes": {
+            "api": ":type/:version/goaltype",
+            "admin": ":type/goaltype",
+            "frontend": "goaltype"
+        },
+        "function": "findAll"
+    }
+]

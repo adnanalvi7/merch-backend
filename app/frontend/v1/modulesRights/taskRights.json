@@ -1,0 +1,133 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Task List",
+        "routes": {
+            "api": ":type/:version/task/list",
+            "admin": ":type/task/list",
+            "frontend": "task/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Task Create",
+        "routes": {
+            "api": ":type/:version/task",
+            "admin": ":type/task",
+            "frontend": "task"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Task Delete",
+        "routes": {
+            "api": ":type/:version/task/:id",
+            "admin": ":type/task/:id",
+            "frontend": "task/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Task Update",
+        "routes": {
+            "api": ":type/:version/task",
+            "admin": ":type/task",
+            "frontend": "task"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Task Status Update",
+        "routes": {
+            "api": ":type/:version/task/update-status",
+            "admin": ":type/task/update-status",
+            "frontend": "task/update-status"
+        },
+        "function": "statusUpdate"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Task View",
+        "routes": {
+            "api": ":type/:version/task/:id",
+            "admin": ":type/task/:id",
+            "frontend": "task/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Task List GET All",
+        "routes": {
+            "api": ":type/:version/task",
+            "admin": ":type/task",
+            "frontend": "task"
+        },
+        "function": "findAll"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Add Task Status",
+        "routes": {
+            "api": ":type/:version/task/add-status",
+            "admin": ":type/task/add-status",
+            "frontend": "task/add-status"
+        },
+        "function": "addTaskStatus"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Update Task Status",
+        "routes": {
+            "api": ":type/:version/task/update-status",
+            "admin": ":type/task/update-status",
+            "frontend": "task/update-status"
+        },
+        "function": "updateTaskStatus"
+    }
+]

@@ -1,0 +1,30 @@
+[
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Get notification list",
+        "routes": {
+            "api": ":type/:version/merchant/notification/list",
+            "admin": ":type/merchant/notification/list",
+            "frontend": "merchant/notification/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Delete and Mark Read Notification",
+        "routes": {
+            "api": ":type/:version/merchant/delete/update/notification",
+            "admin": ":type/merchant/delete/update/notification",
+            "frontend": "merchant/delete/update/notification"
+        },
+        "function": "deleteAndUpdateReadStatus"
+    }
+]

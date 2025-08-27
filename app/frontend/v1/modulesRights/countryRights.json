@@ -1,0 +1,88 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Country List",
+        "routes": {
+            "api": ":type/:version/country/list",
+            "admin": ":type/country/list",
+            "frontend": "country/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Country Create",
+        "routes": {
+            "api": ":type/:version/country",
+            "admin": ":type/country",
+            "frontend": "country"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Country Delete",
+        "routes": {
+            "api": ":type/:version/country/:id",
+            "admin": ":type/country/:id",
+            "frontend": "country/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Country Update",
+        "routes": {
+            "api": ":type/:version/country",
+            "admin": ":type/country",
+            "frontend": "country"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Country View",
+        "routes": {
+            "api": ":type/:version/country/:id",
+            "admin": ":type/country/:id",
+            "frontend": "country/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Country List GET All",
+        "routes": {
+            "api": ":type/:version/country",
+            "admin": ":type/country",
+            "frontend": "country"
+        },
+        "function": "findAll"
+    }
+]

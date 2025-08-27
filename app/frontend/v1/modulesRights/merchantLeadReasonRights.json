@@ -1,0 +1,88 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Lead Reason List",
+        "routes": {
+            "api": ":type/:version/merchantleadreason/list",
+            "admin": ":type/merchantleadreason/list",
+            "frontend": "merchantleadreason/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Lead Reason Create",
+        "routes": {
+            "api": ":type/:version/merchantleadreason",
+            "admin": ":type/merchantleadreason",
+            "frontend": "merchantleadreason"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Lead Reason Delete",
+        "routes": {
+            "api": ":type/:version/merchantleadreason/:id",
+            "admin": ":type/merchantleadreason/:id",
+            "frontend": "merchantleadreason/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Lead Reason Update",
+        "routes": {
+            "api": ":type/:version/merchantleadreason",
+            "admin": ":type/merchantleadreason",
+            "frontend": "merchantleadreason"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Lead Reason View",
+        "routes": {
+            "api": ":type/:version/merchantleadreason/:id",
+            "admin": ":type/merchantleadreason/:id",
+            "frontend": "merchantleadreason/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Lead Reason List GET All",
+        "routes": {
+            "api": ":type/:version/merchantleadreason",
+            "admin": ":type/merchantleadreason",
+            "frontend": "merchantleadreason"
+        },
+        "function": "findAll"
+    }
+]

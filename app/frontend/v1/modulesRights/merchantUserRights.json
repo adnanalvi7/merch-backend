@@ -1,0 +1,274 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "MerchantUser List",
+        "routes": {
+            "api": ":type/:version/merchantuser/list",
+            "admin": ":type/merchantuser/list",
+            "frontend": "merchantuser/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "MerchantUser Create",
+        "routes": {
+            "api": ":type/:version/merchantuser",
+            "admin": ":type/merchantuser",
+            "frontend": "merchantuser"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "MerchantUser Delete",
+        "routes": {
+            "api": ":type/:version/merchantuser/:id",
+            "admin": ":type/merchantuser/:id",
+            "frontend": "merchantuser/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "MerchantUser Delete",
+        "routes": {
+            "api": ":type/:version/merchantinviteduser/:id/:merchantId",
+            "admin": ":type/merchantinviteduser/:id/:merchantId",
+            "frontend": "merchantinviteduser/:id/:merchantId"
+        },
+        "function": "invitedDelete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "MerchantUser Update",
+        "routes": {
+            "api": ":type/:version/merchantuser",
+            "admin": ":type/merchantuser",
+            "frontend": "merchantuser"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "MerchantUser View",
+        "routes": {
+            "api": ":type/:version/merchantuser/:id",
+            "admin": ":type/merchantuser/:id",
+            "frontend": "merchantuser/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "MerchantUser List GET All",
+        "routes": {
+            "api": ":type/:version/merchantuser",
+            "admin": ":type/merchantuser",
+            "frontend": "merchantuser"
+        },
+        "function": "findAll"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "MerchantUser Get Merchant",
+        "routes": {
+            "api": ":type/:version/merchantuser/getmerchant",
+            "admin": ":type/merchantuser/getmerchant",
+            "frontend": "merchantuser/getmerchant"
+        },
+        "function": "getmerchant"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Reset Password",
+        "routes": {
+            "api": ":type/:version/resetpassword",
+            "admin": ":type/resetpassword",
+            "frontend": "resetpassword"
+        },
+        "function": "resetPassword"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Update Password",
+        "routes": {
+            "api": ":type/:version/updatepassword",
+            "admin": ":type/updatepassword",
+            "frontend": "updatepassword"
+        },
+        "function": "updatePassword"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Merchant User Profile Photo",
+        "routes": {
+            "api": ":type/:version/merchantuser/profile_pic"    ,
+            "admin": ":type/merchantuser/profile_pic",
+            "frontend": "merchantuser/profile_pic"
+        },
+        "function": "uploadProfileImage"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Merchant User Profile Photo",
+        "routes": {
+            "api": ":type/:version/merchantuser/languages"    ,
+            "admin": ":type/merchantuser/languages",
+            "frontend": "merchantuser/languages"
+        },
+        "function": "updateMerLanguage"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Merchant User Profile Photo",
+        "routes": {
+            "api": ":type/:version/merchantuser/updatepassword"    ,
+            "admin": ":type/merchantuser/updatepassword",
+            "frontend": "merchantuser/updatepassword"
+        },
+        "function": "updatePassword"
+    },{
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Merchant User Deactive",
+        "routes": {
+            "api": ":type/:version/merchantuser/deactive"    ,
+            "admin": ":type/merchantuser/deactive",
+            "frontend": "merchantuser/deactive"
+        },
+        "function": "userDeactive"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Merchant Invited User",
+        "routes": {
+            "api": ":type/:version/merchantuser/invited",
+            "admin": ":type/merchantuser/invited",
+            "frontend": "merchantuser/invited"
+        },
+        "function": "invitedUserList"
+    } ,
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "MerchantUser List",
+        "routes": {
+            "api": ":type/:version/merchantuserdata/list",
+            "admin": ":type/merchantuserdata/list",
+            "frontend": "merchantuserdata/list"
+        },
+        "function": "merchantUserList"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "MerchantUser Update invited user data",
+        "routes": {
+            "api": ":type/:version/merchantuser/invited/update",
+            "admin": ":type/merchantuser/invited/update",
+            "frontend": "merchantuser/invited/update"
+        },
+        "function": "updateInvitedUserEmail"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Check invited user already exist",
+        "routes": {
+            "api": ":type/:version/merchantuser/invited/exist",
+            "admin": ":type/merchantuser/invited/exist",
+            "frontend": "merchantuser/invited/exist"
+        },
+        "function": "checkUserExist"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Reactivate user",
+        "routes": {
+            "api": ":type/:version/merchantuser/reactivate",
+            "admin": ":type/merchantuser/reactivate",
+            "frontend": "merchantuser/reactivate"
+        },
+        "function": "reactivateUser"
+    }
+]

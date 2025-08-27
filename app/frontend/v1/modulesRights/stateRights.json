@@ -1,0 +1,88 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "State List",
+        "routes": {
+            "api": ":type/:version/state/list",
+            "admin": ":type/state/list",
+            "frontend": "state/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "State Create",
+        "routes": {
+            "api": ":type/:version/state",
+            "admin": ":type/state",
+            "frontend": "state"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "State Delete",
+        "routes": {
+            "api": ":type/:version/state/:id",
+            "admin": ":type/state/:id",
+            "frontend": "state/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "State Update",
+        "routes": {
+            "api": ":type/:version/state",
+            "admin": ":type/state",
+            "frontend": "state"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "State View",
+        "routes": {
+            "api": ":type/:version/state/:id",
+            "admin": ":type/state/:id",
+            "frontend": "state/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "State List GET All",
+        "routes": {
+            "api": ":type/:version/state",
+            "admin": ":type/state",
+            "frontend": "state"
+        },
+        "function": "findAll"
+    }
+]

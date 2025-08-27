@@ -1,0 +1,207 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer List",
+        "routes": {
+            "api": ":type/:version/merchantcustomer/list",
+            "admin": ":type/merchantcustomer/list",
+            "frontend": "merchantcustomer/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer Create",
+        "routes": {
+            "api": ":type/:version/merchantcustomer",
+            "admin": ":type/merchantcustomer",
+            "frontend": "merchantcustomer"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer Delete",
+        "routes": {
+            "api": ":type/:version/merchantcustomer/:id",
+            "admin": ":type/merchantcustomer/:id",
+            "frontend": "merchantcustomer/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer Update",
+        "routes": {
+            "api": ":type/:version/merchantcustomer",
+            "admin": ":type/merchantcustomer",
+            "frontend": "merchantcustomer"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer View",
+        "routes": {
+            "api": ":type/:version/merchantcustomer/:id",
+            "admin": ":type/merchantcustomer/:id",
+            "frontend": "merchantcustomer/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer List GET All",
+        "routes": {
+            "api": ":type/:version/merchantcustomer",
+            "admin": ":type/merchantcustomer",
+            "frontend": "merchantcustomer"
+        },
+        "function": "findAll"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer Update Language",
+        "routes": {
+            "api": ":type/:version/merchantcustomer/updateLanguage",
+            "admin": ":type/merchantcustomer/updateLanguage",
+            "frontend": "merchantcustomer/updateLanguage"
+        },
+        "function": "updateLanguage"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer Update Price",
+        "routes": {
+            "api": ":type/:version/merchantcustomer/updatePrice",
+            "admin": ":type/merchantcustomer/updatePrice",
+            "frontend": "merchantcustomer/updatePrice"
+        },
+        "function": "updatePrice"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer Tags Update",
+        "routes": {
+            "api": ":type/:version/merchantcustomer/updatetags",
+            "admin": ":type/merchantcustomer/updatetags",
+            "frontend": "merchantcustomer/updatetags"
+        },
+        "function": "updateTags"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer Update Language",
+        "routes": {
+            "api": ":type/:version/merchantcustomer/updateProfilePhoto",
+            "admin": ":type/merchantcustomer/updateProfilePhoto",
+            "frontend": "merchantcustomer/updateProfilePhoto"
+        },
+        "function": "updateProfilePhoto"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer Update Rating",
+        "routes": {
+            "api": ":type/:version/merchantcustomer/updaterating",
+            "admin": ":type/merchantcustomer/updaterating",
+            "frontend": "merchantcustomer/updaterating"
+        },
+        "function": "updateRating"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer Update Convert Lead",
+        "routes": {
+            "api": ":type/:version/merchantcustomer/convertlead",
+            "admin": ":type/merchantcustomer/convertlead",
+            "frontend": "merchantcustomer/convertlead"
+        },
+        "function": "convertToLead"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer View",
+        "routes": {
+            "api": ":type/:version/merchantcustomer/info/:id",
+            "admin": ":type/merchantcustomer/info/:id",
+            "frontend": "merchantcustomer/info/:id"
+        },
+        "function": "merchantcustomerInfo"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Merchant Customer Bulk Action",
+        "routes": {
+            "api": ":type/:version/merchantcustomer/bulkaction",
+            "admin": ":type/merchantcustomer/bulkaction",
+            "frontend": "merchantcustomer/bulkaction"
+        },
+        "function": "bulkaction"
+    }
+]

@@ -1,0 +1,88 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Formcontacts List",
+        "routes": {
+            "api": ":type/:version/formcontacts/list",
+            "admin": ":type/formcontacts/list",
+            "frontend": "formcontacts/list"
+        },
+        "function": "index"
+    },
+    {
+        "method": [
+            "GET",
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Formcontacts Create",
+        "routes": {
+            "api": ":type/:version/formcontacts",
+            "admin": ":type/formcontacts",
+            "frontend": "formcontacts"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "DELETE"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Formcontacts Delete",
+        "routes": {
+            "api": ":type/:version/formcontacts/:id",
+            "admin": ":type/formcontacts/:id",
+            "frontend": "formcontacts/:id"
+        },
+        "function": "delete"
+    },
+    {
+        "method": [
+            "PUT",
+            "PATCH"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Formcontacts Update",
+        "routes": {
+            "api": ":type/:version/formcontacts",
+            "admin": ":type/formcontacts",
+            "frontend": "formcontacts"
+        },
+        "function": "update"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Formcontacts View",
+        "routes": {
+            "api": ":type/:version/formcontacts/:id",
+            "admin": ":type/formcontacts/:id",
+            "frontend": "formcontacts/:id"
+        },
+        "function": "view"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": true,
+        "name": "Formcontacts List GET All",
+        "routes": {
+            "api": ":type/:version/formcontacts",
+            "admin": ":type/formcontacts",
+            "frontend": "formcontacts"
+        },
+        "function": "findAll"
+    }
+]

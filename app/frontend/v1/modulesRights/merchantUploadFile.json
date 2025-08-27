@@ -1,0 +1,58 @@
+[
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Merchant Parse Uploaded File",
+        "routes": {
+            "api": ":type/:version/merchant/parse/upload/file",
+            "admin": ":type/merchant/parse/upload/file",
+            "frontend": "merchant/parse/upload/file"
+        },
+        "function": "parseFile"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Merchant create file upload record",
+        "routes": {
+            "api": ":type/:version/merchant/upload/file",
+            "admin": ":type/merchant/upload/file",
+            "frontend": "merchant/upload/file"
+        },
+        "function": "create"
+    },
+    {
+        "method": [
+            "POST"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Merchant check contact email exist",
+        "routes": {
+            "api": ":type/:version/merchant/contact/email/exist",
+            "admin": ":type/merchant/contact/email/exist",
+            "frontend": "merchant/contact/email/exist"
+        },
+        "function": "alreadyExistEmailCheck"
+    },
+    {
+        "method": [
+            "GET"
+        ],
+        "aclCheck": false,
+        "authCheck": false,
+        "name": "Contact csv header list",
+        "routes": {
+            "api": ":type/:version/merchant/contact/csv/header/list",
+            "admin": ":type/merchant/contact/csv/header/list",
+            "frontend": "merchant/contact/csv/header/list"
+        },
+        "function": "headerList"
+    }
+]
